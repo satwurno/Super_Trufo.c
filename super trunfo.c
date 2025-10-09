@@ -11,9 +11,11 @@ int main()
     float area;
     float pib;
     int pontosT;
+    float densidade;
+    float pibPerCapita;
 
     printf("--bem-vindo-ao-jogo-de-cartas-super-trunfo--\n");
-    //
+    printf("---VAMOS-CRIAR-SUA-PRIMEIRA-CARTA---\n");
     printf("escolha uam letra de A a H para representar os estado\n");
     scanf(" %c", &estado);
     printf("escolha o codigo da carrta, ex: 01, 02, 03,etc...\n");
@@ -38,6 +40,12 @@ int main()
     printf("Area:% .2f\n", area);
     printf("Pib:% .2f\n", pib);
     printf("Pontos de Turismo:% d\n", pontosT);
+    // caululo de densidade demografica e pib per capita
+    densidade = habitates / area;
+    pibPerCapita = pib / habitates;
+    printf("Densidade Demografica: %.2f\n", densidade);
+    printf("PIB per Capita: %.2f\n", pibPerCapita);
+
     printf("---AGORA-VAMOS-CRIAR-SUA-SEGUNDA-CARTA---\n");
     printf("escolha uam letra de A a H para representar os estado\n");
     scanf(" %c", &estado);
@@ -61,6 +69,12 @@ int main()
     printf("Area:% .2f\n", area);
     printf("Pib:% .2f\n", pib);
     printf("Pontos de Turismo:% d\n", pontosT);
+    densidade = habitates / area;
+    // caululo de densidade demografica e pib per capitaS
+    densidade = habitates / area;
+    pibPerCapita = pib / habitates;
+    printf("Densidade Demografica: %.2f\n", densidade);
+    printf("PIB per Capita: %.2f\n", pibPerCapita);
 
     return 0;
 }
