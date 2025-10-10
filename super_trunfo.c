@@ -24,6 +24,7 @@ int main()
 
     printf("--bem-vindo-ao-jogo-de-cartas-super-trunfo--\n");
     printf("---VAMOS-CRIAR-SUA-PRIMEIRA-CARTA01---\n");
+    // entrada de dados da primeira carta
     printf("escolha uam letra de A a H para representar os estado\n");
     scanf(" %c", &estado);
     printf("escolha o codigo da carrta, ex: 01, 02, 03,etc...\n");
@@ -54,10 +55,12 @@ int main()
     pibPerCapital_01 = (float)pib_01 / habitantes_01;
     printf("Densidade Demografica: %.2f\n", densidade_01);
     printf("PIB per Capita: %.2f\n", pibPerCapital_01);
+    // caulculo de super poder
     superpoder_01 = pibPerCapital_01 + pontosT_01 + habitantes_01 + area_01 - densidade_01;
     printf("Seu super poder e: %.2f\n", superpoder_01);
 
     printf("---AGORA-VAMOS-CRIAR-SUA-SEGUNDA-CARTA02---\n");
+    // entrada de dados da segunda carta
     printf("escolha uam letra de A a H para representar os estado\n");
     scanf(" %c", &estado);
     printf("escolha o codigo da carta\n");
@@ -88,7 +91,7 @@ int main()
     printf("PIB per Capita: %.2f\n", pibPerCapital_02);
     superpoder_02 = pibPerCapital_02 + pontosT_02 + habitantes_02 + area_02 - densidade_02;
     printf("Seu super poder e: %.2f\n", superpoder_02);
-
+    // comparaçao das cartas
     printf("----RESULTADO DA BATALHA----\n");
 
     if (habitantes_01 > habitantes_02)
